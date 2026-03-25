@@ -1,0 +1,11 @@
+{
+  "objective": "group_softmax_ranking",
+  "train_puzzles": 80,
+  "val_puzzles": 20,
+  "train_examples": 320,
+  "val_examples": 80,
+  "epochs": 4,
+  "best_epoch": 4,
+  "best_val_loss": 1.0774168082662092,
+  "best_val_top1": 0.65
+}
